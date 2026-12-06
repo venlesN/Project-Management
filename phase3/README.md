@@ -4,7 +4,7 @@
 
 | Файл | Что это |
 |---|---|
-| [Отчет](https://docs.google.com/document/d/1LnsLQQgzRj7a-zFb4xWrSfDi5E2HnhcE2-xx2lzgwK4/edit?tab=t.0#heading=h.94llu5j5lbh9) | Отчёт c use-cases, Cosmic Points и Use Case Points |
+| [Отчет](https://docs.google.com/document/d/1LnsLQQgzRj7a-zFb4xWrSfDi5E2HnhcE2-xx2lzgwK4/edit?tab=t.0#heading=h.94llu5j5lbh9) | Отчёт по Фазе 3: каталог из 12 Use Cases, оценка проекта методами COSMIC, Use Case Points и коллективной экспертной оценкой, сопоставление результатов, состав команды, срок реализации и возможные сокращения объёма. |
 
 ## Результат
 В рамках Фазы 3 выполнена независимая оценка размера и трудоёмкости проекта А3 (приложение для личного финансового учёта) тремя методами. Составлен каталог из **12 Use Cases** с основными и альтернативными/негативными сценариями.
